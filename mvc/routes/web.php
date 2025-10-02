@@ -24,10 +24,5 @@ Route::get("/credito", function() {
     return $controller->index();
 });
 
-Route::post("/credito/calculo", function() {
-    $controller = new CreditoController();
-    return $controller->calculo();
-});
-
 Route::dispatch();
 ?>
