@@ -1,8 +1,4 @@
-
-
-
-    <?php
-
+<?php
     namespace lib;
 
     class Route
@@ -50,5 +46,5 @@
             echo "404";
         }
     }
-    ?>
+?>
 
